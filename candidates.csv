@@ -47,7 +47,7 @@ Rank,Package,Score,Tier,Launch_Reachable,Launch_Path,Standalone,Internal_Recursi
 46,autoware_radar_fusion_to_detected_object,70,review,False,,False,0,0,0,,,0,0,0,1,src/universe/autoware_universe/perception/autoware_radar_fusion_to_detected_object
 47,autoware_radar_object_tracker,70,review,False,,False,0,0,0,,,0,0,0,1,src/universe/autoware_universe/perception/autoware_radar_object_tracker
 48,autoware_traffic_light_rviz_plugin,70,review,False,,False,0,0,0,,,0,0,0,2,src/universe/autoware_universe/visualization/autoware_traffic_light_rviz_plugin
-49,autoware_topic_relay_controller,65,review,False,,False,0,0,0,,tier4_system_msgs,5,0,0,4,src/universe/autoware_universe/system/autoware_topic_relay_controller
+49,autoware_topic_relay_controller,65,review,False,,False,0,0,0,,tier4_system_msgs,5,0,0,7,src/universe/autoware_universe/system/autoware_topic_relay_controller
 50,autoware_camera_streampetr,50,review,False,,False,0,0,1,perception_utils,,0,0,0,1,src/universe/autoware_universe/perception/autoware_camera_streampetr
 51,autoware_accel_brake_map_calibrator,45,review,False,,False,0,0,1,autoware_raw_vehicle_cmd_converter,tier4_external_api_msgs;tier4_vehicle_msgs,5,0,0,2,src/universe/autoware_universe/vehicle/autoware_accel_brake_map_calibrator
 52,autoware_joy_controller,45,review,False,,False,0,0,1,tier4_api_utils,tier4_control_msgs;tier4_external_api_msgs,5,0,0,3,src/universe/autoware_universe/control/autoware_joy_controller
