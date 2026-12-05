@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T04:19:26+00:00",
-  "total_packages": 239,
+  "generated_at": "2026-12-05T11:59:25+00:00",
+  "total_packages": 238,
   "tier_counts": {
     "ready": 42,
     "review": 10,
-    "used_by_launch": 187
+    "used_by_launch": 186
   },
   "commits": {
     "autoware": "3244f2862111c3f10d14441fd5d0cab46994eb6b",
-    "universe": "284b157b9e3c35505b31a139830ab35b8727a5b6",
-    "launch": "0e46756fe56a80535b321d6f0baacbe4ba221168"
+    "universe": "3e120f4a0e97f540e1dc52151365ead8c7da5924",
+    "launch": "73cae4cd34f899ff250a1dbdc3ea6e1101e7a343"
   }
 }
