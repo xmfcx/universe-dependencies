@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:29:23+00:00",
+  "generated_at": "2026-12-09T16:47:21+00:00",
   "total_packages": 238,
   "tier_counts": {
     "ready": 42,
@@ -7,8 +7,8 @@
     "used_by_launch": 186
   },
   "commits": {
-    "autoware": "406745c761ad781352f710ce09e176091597b3ac",
-    "universe": "0952b36bc310634334e08ac69c28321ff705e0cf",
+    "autoware": "796bc49b886c792d133983d3f75baa8beae86721",
+    "universe": "bdd4e256c543f0ffc31be978de2bb8147c202a67",
     "launch": "940e3045828b771430bd03d26d3ed044299edf19"
   }
 }
